@@ -260,13 +260,15 @@ header {
 .post-summary {
   font-style: normal;
   text-overflow: hidden;
+  border: 1px dotted grey;
 }
 
 .post-date {
   margin-top: auto;
-  padding-top: 0.75rem;
   margin-bottom: 0;
   font-style: italic;
+  font-size: 0.8rem;
+  padding-bottom: 0.5rem;
 }
 
 .post-summary {
@@ -277,7 +279,6 @@ header {
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
-  border-top: 1px dotted grey;
 }
 
 /* Inside each blog post */
