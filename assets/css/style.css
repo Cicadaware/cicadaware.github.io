@@ -156,11 +156,6 @@ header {
 
 /* content */
 
-.homepage-content {
-  display: block;
-  text-align: center;
-}
-
 .project-menu {
   display: flex;
   width: 100%;
@@ -246,7 +241,7 @@ header {
   margin: 0;
   font-size: 2rem;
   text-decoration: none;
-  text-overflow: hidden;
+  overflow: hidden;
   font-weight: bold;
 }
 
@@ -259,7 +254,7 @@ header {
 
 .post-summary {
   font-style: normal;
-  text-overflow: hidden;
+  overflow: hidden;
   border: 1px dotted grey;
 }
 
@@ -269,16 +264,6 @@ header {
   font-style: italic;
   font-size: 0.8rem;
   padding-bottom: 0.5rem;
-}
-
-.post-summary {
-  color: #ddd;
-  display: -webkit-box;
-  line-clamp: 2;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 /* Inside each blog post */
@@ -314,20 +299,39 @@ header {
   margin: auto;
 }
 
-.post-content p, .post-content ul {
-  box-sizing: border-box;
-  line-height: 1.6;
+.post-content h3 {
+  text-decoration: underline;
+  font-weight: 400;
+  margin: 0 auto;
+  padding: 1rem 1rem 0 1rem;
+}
+.post-content p {
+  box-sizing: border-box; 
+  line-height: 2;
+  margin: 0 auto;
   padding: 1rem;
-  margin: auto;
+} 
+
+.post-content ul, .post-content ol {
+  text-align: left;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.post-content li {
+  list-style-position: inside;
+  padding: 0.2rem;
 }
 
 .post-content img {
   border: 1px solid grey;
+  margin: 1rem auto;
 }
+
 .game-window {
   display: block;
   max-width: 100%;
-  margin: 0 auto;
+  margin: 1rem auto;
 }
 
 /* footer */
