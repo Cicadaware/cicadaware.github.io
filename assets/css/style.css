@@ -176,18 +176,12 @@ header {
   background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
 } 
 
-.page-container {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid grey;
-  min-height:78.5vh;
-  margin: 0;
-}
-
 .content {
   display: flex;
   flex-direction: column;
   background-color: #1a1a1a;
+  border: 1px solid grey;
+  min-height:78.5vh;
   overflow: hidden;
   background-image: url('https://raw.githubusercontent.com/Cicadaware/cicadaware.github.io/refs/heads/main/assets/images/background.png'); 
   background-repeat: repeat;
@@ -281,6 +275,13 @@ header {
   flex: 0 0 clamp(1rem, 10vw, 12rem);
 }
 
+.post-description {
+  border-left: 1px solid grey;
+  border-right: 1px solid grey;
+  background-color: rgb(20, 20, 20); 
+  box-shadow:  10px 0 10px -4px black, -10px 0 10px -4px black;
+}
+
 .post-content {
   border-left: 1px solid grey;
   border-right: 1px solid grey;
@@ -290,7 +291,7 @@ header {
   flex: 1;
 }
 
-.post-content h2 {
+.post-content h2, .post-description h2 {
   font-size: 2rem;
   text-align: center;
   border-top: 1px solid grey;
@@ -305,7 +306,7 @@ header {
   margin: 0 auto;
   padding: 1rem 1rem 0 1rem;
 }
-.post-content p {
+.post-content p, .post-description p {
   box-sizing: border-box; 
   line-height: 2;
   margin: 0 auto;
