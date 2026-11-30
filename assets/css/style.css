@@ -40,7 +40,7 @@ header {
   min-width: 0;
   margin: 0.5rem;
   white-space: nowrap;
-  overflow:hidden;
+  overflow: hidden;
   text-overflow: ellipsis;
   max-width: 100%;
 }
@@ -175,9 +175,14 @@ header {
   background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
 } 
 
-.tag-menu {
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
   margin: 1rem auto;
+  justify-content: center;
+  align-items: center;
 }
+
 
 .tag-item {
   border: 1px solid grey;
@@ -185,6 +190,7 @@ header {
   background-color: rgb(20, 20, 20);
   margin: 2px;
   padding: 3px;
+  text-align: center;
 }
 
 .tag-item:hover {
@@ -205,6 +211,7 @@ header {
 }
 
 /* Each post card inside content class */
+
 .post-grid {
   display: flex;
   flex-wrap: wrap;
@@ -366,9 +373,8 @@ header {
   margin: 1rem auto;
 }
 
-.tag-cloud {
-  margin: 1rem auto;
-  text-align: center;
+.list-item:hover {
+  text-decoration: underline;
 }
 
 /* footer */
