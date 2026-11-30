@@ -181,8 +181,10 @@ header {
 
 .tag-item {
   border: 1px solid grey;
-  border-radius: 15px;
+  border-radius: 14px;
   background-color: rgb(20, 20, 20);
+  margin: 2px;
+  padding: 3px;
 }
 
 .tag-item:hover {
@@ -271,7 +273,12 @@ header {
 }
 
 .post-tags {
- overflow: auto;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+  text-align: center;
 }
 
 /* Inside each blog post */
