@@ -18,20 +18,15 @@ body {
 
 /* header */
 
-header {
-  text-align: center;
-  border: 1px solid grey;
-  border-bottom: none;
-}
-
 .title-nav-section {
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
   align-items: center;
   padding-left: 1rem;
   padding-right: 1rem;
   gap: 1rem;
-  border-radius: 1px;
+  border: 1px solid grey;
 }
 
 .title {
@@ -46,8 +41,11 @@ header {
 }
 
 .nav { 
-  display: inline;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
   vertical-align: top;
+  gap: 0.3rem;
 }
 
 .nav-links {
@@ -163,7 +161,10 @@ header {
 }
 
 .project-menu-item {
+  display: flex;
   flex: 1;
+  justify-content: center;
+  align-items: center;
   font-size: 1.5rem;
   text-align: center;
   background-image: linear-gradient(to bottom, rgb(45, 45, 45), black);
@@ -175,6 +176,28 @@ header {
   background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
 } 
 
+.section-description {
+  background-color: rgb(20, 20, 20); 
+  box-shadow:  10px 0 10px -4px black, -10px 0 10px -4px black;
+} 
+
+.section-description h2 {
+  font-size: 2rem;
+  text-align: center;
+  border-top: 1px solid grey;
+  border-bottom: 1px solid grey;
+  box-shadow: 0px 8px 10px -2px black;
+  margin: auto;
+}
+
+.section-description p {
+  padding: 1rem;
+  text-align: center;
+  margin: 0 auto;
+  border-bottom: 1px solid grey;
+  box-shadow: 0px 8px 10px -2px black;
+}
+
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
@@ -183,10 +206,9 @@ header {
   align-items: center;
 }
 
-
 .tag-item {
   border: 1px solid grey;
-  border-radius: 14px;
+  border-radius:25px;
   background-color: rgb(20, 20, 20);
   margin: 2px;
   padding: 3px;
@@ -303,11 +325,6 @@ header {
   flex: 0 0 clamp(1rem, 10vw, 12rem);
 }
 
-.post-description {
-  background-color: rgb(20, 20, 20); 
-  box-shadow:  10px 0 10px -4px black, -10px 0 10px -4px black;
-} 
-
 .post-content {
   border-left: 1px solid grey;
   border-right: 1px solid grey;
@@ -317,7 +334,7 @@ header {
   flex: 1;
 }
 
-.post-content h2, .post-description h2 {
+.post-content h2 {
   font-size: 2rem;
   text-align: center;
   border-top: 1px solid grey;
@@ -334,18 +351,12 @@ header {
   text-align: center;
 }
 
-.post-content p, .post-description p {
+.post-content p {
   box-sizing: border-box; 
   line-height: 2;
   margin: 0 auto;
   padding: 1rem;
   text-align: center;
-}
-
-.post-description p {
-  text-align: center;
-  border-bottom: 1px solid grey;
-  box-shadow: 0px 8px 10px -2px black;
 }
 
 .post-content ul, .post-content ol {
@@ -367,6 +378,10 @@ header {
   height: auto;
 }
 
+.highlight-word {
+  color: rgb(0, 160, 191);
+}
+
 .game-window {
   display: block;
   max-width: 100%;
@@ -383,8 +398,8 @@ footer {
   text-align: center;
   font-size: 0.9rem;
   color: #888;
-  border-top: none;
   border: 1px solid grey;
+  border-top: none;
   display: block;
   padding: 1rem 0.5rem 0.5rem 0.5rem;
   flex-shrink: 0;
