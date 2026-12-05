@@ -285,6 +285,7 @@ body {
   height: 25vh;
   border-radius: 5px;
   border: 1px solid grey;
+  object-fit: cover;
 }
 
 .post-summary {
@@ -372,14 +373,28 @@ body {
 }
 
 .post-content img {
+  display: flex;
   border: 1px solid grey;
-  margin: 1rem auto;
+  margin: 1rem;
   max-width: 100%;
   height: auto;
+  width: 400px; 
+  height: 360px; 
+  object-fit: cover;
 }
 
 .highlight-word {
   color: rgb(0, 160, 191);
+}
+
+.image-gallery {
+  display: flex; 
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 1rem auto;
+  justify-content: center;
+  align-items: center;
+  
 }
 
 .game-window {
