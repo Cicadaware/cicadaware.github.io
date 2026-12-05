@@ -374,27 +374,23 @@ body {
 .post-content img {
   display: flex;
   border: 1px solid grey;
-  margin: 1rem;
+  margin: 1rem auto;
   max-width: 100%;
-  height: auto;
   width: 400px; 
   height: 360px; 
   object-fit: cover;
-  justify-content: center;
+  flex-wrap: wrap;
 }
 
 .highlight-word {
-  color: rgb(0, 160, 191);
+  color: rgb(0, 160, 190);
 }
 
 .image-gallery {
   display: flex; 
   flex-direction: row;
   flex-wrap: wrap;
-  margin: 1rem auto;
-  justify-content: space-between;
-  align-items: center;
-  
+  margin: 1rem;
 }
 
 .game-window {
