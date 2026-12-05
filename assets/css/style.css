@@ -12,7 +12,6 @@ body {
   color: #e0e0e0;
   font-family: Arial, Helvetica, sans-serif;
   min-height: 100vh;
-  background-color: #0d0d0d;
   margin: 0;
 }
 
@@ -23,41 +22,24 @@ body {
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  padding-left: 1rem;
-  padding-right: 1rem;
-  gap: 1rem;
-  border: 1px solid grey;
+  border-top: 1px solid grey;
+  border-left: 1px solid grey;
+  border-right: 1px solid grey;
+  padding: 1rem;
+  background-color: black;
 }
 
 .title {
   font-size: 2rem;
-  flex-shrink: 1;
-  min-width: 0;
-  margin: 0.5rem;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
   max-width: 100%;
+  margin: 1rem;
 }
 
 .nav { 
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  vertical-align: top;
+  white-space: nowrap;
   gap: 0.3rem;
 }
-
-.nav-links {
-  background-image: linear-gradient(to bottom, rgb(45, 45, 45), black);
-  border: 1px solid grey;
-  box-sizing: border-box;
-  width: 100%;
-}
-
-.nav-links:hover {
-  background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
-} 
 
 .dropdown {
   position: relative;
@@ -87,7 +69,7 @@ body {
   visibility: visible;
 }
 
-.dropdown-nav-item {
+.dropdown-item {
   display: flex;
   padding: 0;
   margin: 0;
@@ -97,7 +79,11 @@ body {
   border: 1px solid grey;
 }
 
-.dropdown-nav-item a {
+.dropdown-item + .dropdown-item {
+  margin-top: -1px;
+}
+
+.dropdown-item a {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -108,15 +94,54 @@ body {
   padding: 0px 2px 0px 2px;
 }
 
-.dropdown-nav-item img {
+.dropdown-item img {
   margin: 2%;
 }
 
-.dropdown-nav-item:hover {
+.dropdown-item:hover {
   background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
 }
 
-@media (max-width: 600px) {
+.nav-link {
+  background-image: linear-gradient(to bottom, rgb(45, 45, 45), black);
+  border: 1px solid grey;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.nav-link:hover {
+  background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
+} 
+
+.project-menu {
+  display: flex;
+  flex-direction: row;
+  padding: 0 0 1rem 0;
+  background: #1a1a1a url('https://raw.githubusercontent.com/Cicadaware/cicadaware.github.io/refs/heads/main/assets/images/background3.png') center / 216px 108px repeat;
+  border: 1px double grey;
+}
+
+.project-menu-item {
+  flex: 1 1 0;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  text-align: center;
+  background-image: linear-gradient(to bottom, rgb(45, 45, 45), black);
+  border: 1px solid grey;
+  margin-top: -1px;
+  margin-left: -1px;
+  margin-right: -1px;
+}
+
+.project-menu-item:hover {
+  background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
+} 
+
+@media (max-width: 800px) {
+  .title-nav-section {
+    flex-direction: column;
+  }
 
   .dropdown:hover .dropdown-menu {
     visibility: visible;
@@ -130,7 +155,7 @@ body {
     visibility: hidden;
   }
 
-  .dropdown-nav-item {
+  .dropdown-item {
     display: flex;
     flex-direction: row;
     padding: 0;
@@ -143,59 +168,53 @@ body {
     border: 1px solid grey;
   }
 
-  .dropdown-nav-item img {
+  .dropdown-item img {
     margin: 2%;
   }
 
-  .dropdown-nav-item:hover {
+  .dropdown-item:hover {
     background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
+  }
+
+  .project-menu {
+    flex-direction: column;
+  }
+
+  .project-menu-item {
+    flex: 1 1 auto;
+  }
+
+  .project-menu-item {
+    margin-left: -1px;
+    margin-right: -1px;
   }
 } 
 
 /* content */
 
-.project-menu {
-  display: flex;
-  width: 100%;
-  margin: 0 auto;
-}
-
-.project-menu-item {
-  display: flex;
-  flex: 1;
-  justify-content: center;
-  align-items: center;
-  font-size: 1.5rem;
-  text-align: center;
-  background-image: linear-gradient(to bottom, rgb(45, 45, 45), black);
-  border: 1px solid grey;
-
-}
-
-.project-menu-item:hover {
-  background-image: linear-gradient(to bottom, black, rgb(45, 45, 45));
-} 
-
 .section-description {
+  display: flex;
+  flex-direction: column;
   background-color: rgb(20, 20, 20); 
   box-shadow:  10px 0 10px -4px black, -10px 0 10px -4px black;
+  border: 1px solid grey;
+  margin-top: -1px;
+  margin-left: -1px;
+  margin-right: -1px;
 } 
 
 .section-description h2 {
+  margin: auto;
   font-size: 2rem;
+  width: 100%;
   text-align: center;
-  border-top: 1px solid grey;
   border-bottom: 1px solid grey;
   box-shadow: 0px 8px 10px -2px black;
-  margin: auto;
 }
 
 .section-description p {
-  padding: 1rem;
+  margin: 1rem auto;
   text-align: center;
-  margin: 0 auto;
-  border-bottom: 1px solid grey;
-  box-shadow: 0px 8px 10px -2px black;
 }
 
 .tag-cloud {
@@ -222,14 +241,10 @@ body {
 .content {
   display: flex;
   flex-direction: column;
-  background-color: #1a1a1a;
   border: 1px solid grey;
   border-top: none;
   min-height:78.5vh;
-  overflow: hidden;
-  background-image: url('https://raw.githubusercontent.com/Cicadaware/cicadaware.github.io/refs/heads/main/assets/images/background.png'); 
-  background-repeat: repeat;
-  background-size: 384px 216px;
+  background: #1a1a1a url('https://raw.githubusercontent.com/Cicadaware/cicadaware.github.io/refs/heads/main/assets/images/background.png') center / 384px 216px repeat;
 }
 
 /* Each post card inside content class */
@@ -319,19 +334,18 @@ body {
 }
 
 .post-spacing {
-  background-image: url('https://raw.githubusercontent.com/Cicadaware/cicadaware.github.io/refs/heads/main/assets/images/background.png');
-  background-repeat: repeat; 
-  background-size: 384px 216px;  
+  background: #1a1a1a url('https://raw.githubusercontent.com/Cicadaware/cicadaware.github.io/refs/heads/main/assets/images/background.png') center / 384px 216px repeat;
   flex: 0 0 clamp(1rem, 10vw, 12rem);
 }
 
 .post-content {
-  border-left: 1px solid grey;
-  border-right: 1px solid grey;
+  border: 1px solid grey;
   background-color: rgb(20, 20, 20); 
   box-shadow:  10px 0 10px -4px black, -10px 0 10px -4px black;
   z-index: 1;
   flex: 1;
+  margin-bottom: -1px;
+  margin-top: -1px;
 }
 
 .post-content h2 {
@@ -341,6 +355,7 @@ body {
   border-bottom: 1px solid grey;
   box-shadow: 0px 8px 10px -2px black;
   margin: auto;
+  margin-top: -1px;
 }
 
 .post-content h3 {
@@ -414,6 +429,7 @@ footer {
   display: block;
   padding: 1rem 0.5rem 0.5rem 0.5rem;
   flex-shrink: 0;
+  background-color: black;
 }
 
 .home-link {
@@ -426,8 +442,4 @@ a {
   color: #ddd;
   text-decoration: none;
   padding: 0.2rem;
-}
-
-header, footer {
-  background-color: black;
 }
